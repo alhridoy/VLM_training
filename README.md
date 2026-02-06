@@ -197,8 +197,6 @@ The model demonstrates the ability to:
 
 Each image is paired with a generated caption (shown in green), demonstrating the model's vision-language understanding capabilities after the 2-stage training process.
 
-> **Note:**  The model was trained on just **50,000 image-caption pairs** (a small subset of Conceptual Captions) and the entire 2-stage training process completed in approximately **4 hours** on a single GPU. Despite the limited data and training time, the model demonstrates meaningful vision-language understanding, making this an accessible starting point for learning VLM development.
-
 ## Model Architecture
 
 ### Q-Former
