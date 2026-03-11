@@ -64,25 +64,7 @@ vlm/
 - CUDA-capable GPU recommended (can also run on MPS/CPU)
 - ~10GB disk space for dataset
 
-### Steps
 
-1. **Clone the repository**
-```bash
-git clone https://github.com/avbiswas/vlm.git
-cd vlm
-```
-
-2. **Install dependencies**
-
-Using `uv` (recommended):
-```bash
-uv pip install -e .
-```
-
-Or using `pip`:
-```bash
-pip install -e .
-```
 
 
 3. **Download the dataset**
